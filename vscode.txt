@@ -1,0 +1,2 @@
+git config --global user.name "nikishovinka"
+git config --global user.email "alsnkshv@gmail.com"
